@@ -35,7 +35,6 @@ All ADE/FDE values above are normalized image-coordinate units unless the source
 - [`manifests/`](manifests/) — file-by-file SHA-256 manifest; source package inventory; exclusion reasons.
 - [`scripts/`](scripts/) — secret/file-size checks, local WSL supplement collection, historical private-publishing helper.
 
-
 ## Research evidence index
 
 Browse [the Stage 12 published manuscript-to-evidence index](docs/analysis/STAGE12_PUBLISHED_EVIDENCE_INDEX.md) and [public-release/reproducibility checklist](docs/analysis/STAGE12_PUBLICATION_AND_REPRODUCIBILITY.md). Each link identifies a published source artifact, not independent experimental replication.
@@ -43,6 +42,15 @@ Browse [the Stage 12 published manuscript-to-evidence index](docs/analysis/STAGE
 ## Datasets and models
 
 This repository **does not redistribute** original BIRDSAI/WildBox/BAMBI/COCO images, videos, protected wildlife camera metadata, GPS/geocoordinates, or `.pt` checkpoints. See [`data/README.md`](data/README.md) and [`models/README.md`](models/README.md) for the provenance checklist. Historical scripts may require datasets/checkpoints in their original expected E: drive paths and old library versions.
+
+## Elephant detector fine-tuning workstream
+
+The separate hard-negative dataset and YOLOv8 fine-tuning run are documented in:
+
+- [Hard-negative dataset handling](data/elephant_hard_negatives/README.md)
+- [YOLOv8 fine-tuning run 02](experiments/elephant_detector_finetune_02/README.md)
+
+Raw negative images, the original split manifest, unreviewed training configuration, batch-preview images and model checkpoints are intentionally kept out of this public repository by default. Only reviewed, sanitized metrics, plots and provenance summaries should be added.
 
 ## Reproducibility and evidence classification
 

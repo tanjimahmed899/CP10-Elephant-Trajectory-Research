@@ -13,10 +13,23 @@ CREDENTIALS=[
   ('OpenAI-like key',re.compile(rb'sk-[A-Za-z0-9]{30,}')),
   ('literal secret assignment',re.compile(rb'(?im)^\s*(?:API_KEY|ACCESS_TOKEN|PASSWORD|CLIENT_SECRET)\s*=\s*[\x22\x27][^\x22\x27\n]{10,}[\x22\x27]')),
 ]
-HEADERS={'gps','latitude','longitude','lat_deg','lon_deg','easting','northing','utm_x','utm_y','world_x','world_y','geolocation','gps_lat','gps_lon'}
-RISK_PATH=re.compile(r'(?i)(?:gps|latitude|longitude|geo(?:reference|location)|camera_?(?:pose|extrinsic)|flight_?metadata|world_?(?:trajectory|coordinate)|precise_?location|cameras\.json)')
-EXTERNAL_PATH=re.compile(rb'(?i)/(?:mnt/[ce]/|home/student/)|[A-Za-z]:\\(?:Users|AIUB)')
+GEO_HEADERS={
+  'gps','latitude','longitude','lat_deg','lon_deg','latitude_deg','longitude_deg',
+  'easting','northing','utm_x','utm_y','utm_easting','utm_northing',
+  'world_x','world_y','world_z','world_x_m','world_y_m','world_z_m',
+  'geolocation','gps_lat','gps_lon','gps_latitude','gps_longitude',
+}
+SPATIAL_HEADERS={
+  'x_m','y_m','z_m','x_span_m','y_span_m','z_span_m','path_extent_xy_m',
+  'history_x_min','history_x_max','history_y_min','history_y_max',
+  'future_x_min','future_x_max','future_y_min','future_y_max',
+  'canonical_origin_x','canonical_origin_y',
+}
+RISK_PATH=re.compile(r'(?i)(?:gps|latitude|longitude|geo(?:ref(?:erence)?|location)|camera_?(?:pose|extrinsic)|flight_?metadata|world_?(?:trajectory|coordinate)|track_?geometry|precise_?location|cameras\.json)')
+# Match POSIX mount/home paths and Windows drive-root paths with one backslash.
+EXTERNAL_PATH=re.compile(rb'(?i)(?:/(?:mnt/[a-z]/|home/[^/]+/)|[A-Za-z]:\\)')
 DOCUMENT_EXT={'.pdf','.docx','.doc','.pptx','.xlsx'}
+IMAGE_EXT={'.png','.jpg','.jpeg','.webp'}
 UNINSPECTED_EXT={'.npz','.npy','.pt','.pth','.ckpt','.onnx','.zip','.mp4','.avi','.mov'}
 TEXT_EXT={'.py','.sh','.ps1','.json','.csv','.txt','.md','.yaml','.yml','.toml','.ini','.xml','.gitattributes','.gitignore'}
 
@@ -35,6 +48,7 @@ def audit(repo,out):
     flags=[];ext=path.suffix.lower();raw=None
     if size>100*1024**2:flags.append('GIT_SIZE_GT_100M')
     if ext in DOCUMENT_EXT:flags.append('DOCUMENT_MANUAL_RIGHTS_AND_PERSONAL_DATA_REVIEW')
+    if ext in IMAGE_EXT:flags.append('IMAGE_MANUAL_SOURCE_RIGHTS_AND_LOCATION_REVIEW')
     if ext in UNINSPECTED_EXT:flags.append('BINARY_CONTENT_NOT_INSPECTED')
     if RISK_PATH.search(str(rel)):flags.append('POSSIBLE_LOCATION_METADATA_FILENAME')
     if ext in TEXT_EXT and size<=20*1024**2:
@@ -44,9 +58,10 @@ def audit(repo,out):
       if ext=='.csv':
         head=raw.splitlines()[0].decode('utf-8','replace') if raw.splitlines() else ''
         try:
-          columns=[x.strip().strip('"\'').lower().replace(' ','_') for x in next(csv.reader([head]))]
+          columns=[x.strip().strip('"\\'').lower().replace(' ','_') for x in next(csv.reader([head]))]
         except Exception:columns=[]
-        if set(columns)&HEADERS:flags.append('POSSIBLE_GEOLOCATION_CSV_FIELD')
+        if set(columns)&GEO_HEADERS:flags.append('POSSIBLE_GEOLOCATION_CSV_FIELD')
+        if set(columns)&SPATIAL_HEADERS:flags.append('POSSIBLE_SPATIAL_TRAJECTORY_CSV_FIELD')
       if EXTERNAL_PATH.search(raw):flags.append('LOCAL_ABSOLUTE_PATH_IN_TEXT')
     elif ext in TEXT_EXT:flags.append('LARGE_TEXT_NOT_CONTENT_SCANNED')
     rows.append({'path':str(rel).replace('\\','/'),'size_bytes':size,'findings':';'.join(sorted(set(flags))),

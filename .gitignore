@@ -37,3 +37,18 @@ logs/local/
 
 # Source excerpts containing unreviewed geolocation metadata
 /experiments/CP10_Research_Stage2_Revision_Reports/results/R9_canonicalization_isotropic_ablation/R9H_A_canonicalization_source_lock/R9H_A_CANONICALIZATION_SOURCE_CANDIDATES.csv
+
+# Elephant hard-negative source data: keep raw images and the original
+# split manifest local until provenance, licensing and metadata are reviewed.
+/data/elephant_hard_negatives/train/
+/data/elephant_hard_negatives/hard_test/
+/data/elephant_hard_negatives/hard_negative_split.csv
+
+# YOLOv8 fine-tuning run: do not publish weights, raw batch previews or
+# the unreviewed local training configuration.
+/experiments/elephant_detector_finetune_02/weights/
+/experiments/elephant_detector_finetune_02/args.yaml
+/experiments/elephant_detector_finetune_02/train_batch*.jpg
+/experiments/elephant_detector_finetune_02/labels.jpg
+/experiments/elephant_detector_finetune_02/val_batch*_labels.jpg
+/experiments/elephant_detector_finetune_02/val_batch*_pred.jpg
