@@ -58,7 +58,7 @@ def audit(repo,out):
       if ext=='.csv':
         head=raw.splitlines()[0].decode('utf-8','replace') if raw.splitlines() else ''
         try:
-          columns=[x.strip().strip('"\\'').lower().replace(' ','_') for x in next(csv.reader([head]))]
+          columns=[x.strip().strip('"').strip("'").lower().replace(' ','_') for x in next(csv.reader([head]))]
         except Exception:columns=[]
         if set(columns)&GEO_HEADERS:flags.append('POSSIBLE_GEOLOCATION_CSV_FIELD')
         if set(columns)&SPATIAL_HEADERS:flags.append('POSSIBLE_SPATIAL_TRAJECTORY_CSV_FIELD')
