@@ -1,0 +1,58 @@
+Image_ID,Category,Filename,Model,Class,Confidence,Xmin,Ymin,Xmax,Ymax
+1,real_elephant,ef9e9403c69a9f65_jpg.rf.8e2cdbf7f70ae9fe44d5adc5c5a7147b.jpg,Elephant-only V2,elephant,0.42733,353.00164794921875,4.5972676277160645,1022.6657104492188,661.9739379882812
+1,real_elephant,ef9e9403c69a9f65_jpg.rf.8e2cdbf7f70ae9fe44d5adc5c5a7147b.jpg,Animal31,Elephant,0.91206,0.0,0.0,1024.0,681.0
+2,real_elephant,23956cdcc77d1125_jpg.rf.ac2593de2f757ac5d2650feda5c64975.jpg,Elephant-only V2,No detection,,,,,
+2,real_elephant,23956cdcc77d1125_jpg.rf.ac2593de2f757ac5d2650feda5c64975.jpg,Animal31,Elephant,0.96105,22.451854705810547,20.806591033935547,843.31298828125,754.9049682617188
+3,real_elephant,024760bfa3f4aec2_jpg.rf.d09fc60902dd7c41b007e4294dafd1f4.jpg,Elephant-only V2,elephant,0.63974,458.44305419921875,5.7829742431640625,1024.0,674.3961181640625
+3,real_elephant,024760bfa3f4aec2_jpg.rf.d09fc60902dd7c41b007e4294dafd1f4.jpg,Animal31,Elephant,0.9709,465.345703125,0.0,1023.4050903320312,677.5806884765625
+4,real_elephant,44a7948bb458506d_jpg.rf.d84bf35e38556efb90b7d29f9894ec63.jpg,Elephant-only V2,elephant,0.46128,224.343017578125,257.2690124511719,682.4683837890625,632.34912109375
+4,real_elephant,44a7948bb458506d_jpg.rf.d84bf35e38556efb90b7d29f9894ec63.jpg,Animal31,Elephant,0.88601,219.7472686767578,260.74334716796875,680.3804931640625,632.1419067382812
+5,real_other_animals,346a180f6fa1ff1c_jpg.rf.d3febda867435f5e1ad3db210c468e48.jpg,Elephant-only V2,No detection,,,,,
+5,real_other_animals,346a180f6fa1ff1c_jpg.rf.d3febda867435f5e1ad3db210c468e48.jpg,Animal31,Monkey,0.91478,404.9725646972656,230.40750122070312,716.2152099609375,636.2081298828125
+6,real_other_animals,2fd6bc9d2385388f_jpg.rf.a60f153d791bb49769a83abb3d53b708.jpg,Elephant-only V2,No detection,,,,,
+6,real_other_animals,2fd6bc9d2385388f_jpg.rf.a60f153d791bb49769a83abb3d53b708.jpg,Animal31,Horse,0.91101,305.47723388671875,49.89697265625,852.5407104492188,577.7250366210938
+7,real_other_animals,1872b3568de0cf72_jpg.rf.96a58ca53caba210cd1e24b6497d1510.jpg,Elephant-only V2,No detection,,,,,
+7,real_other_animals,1872b3568de0cf72_jpg.rf.96a58ca53caba210cd1e24b6497d1510.jpg,Animal31,Monkey,0.86158,96.35546875,123.29219055175781,665.00537109375,678.8204345703125
+8,real_other_animals,0de414a873a3f327_jpg.rf.0465cb0b20b8b2834463d3817e6d6a7e.jpg,Elephant-only V2,No detection,,,,,
+8,real_other_animals,0de414a873a3f327_jpg.rf.0465cb0b20b8b2834463d3817e6d6a7e.jpg,Animal31,Deer,0.93297,509.33270263671875,241.5863800048828,860.8487548828125,667.7039184570312
+8,real_other_animals,0de414a873a3f327_jpg.rf.0465cb0b20b8b2834463d3817e6d6a7e.jpg,Animal31,Deer,0.92593,68.04814147949219,12.200966835021973,491.5459899902344,646.5147705078125
+9,synthetic_mixed,african_savanna_wildlife_tableau.png,Elephant-only V2,elephant,0.53688,110.91924285888672,207.3086700439453,566.7468872070312,632.6282348632812
+9,synthetic_mixed,african_savanna_wildlife_tableau.png,Animal31,Lion,0.9793,44.968292236328125,609.5485229492188,717.30615234375,938.3180541992188
+9,synthetic_mixed,african_savanna_wildlife_tableau.png,Animal31,Elephant,0.96588,107.03604125976562,209.87014770507812,559.746826171875,627.5746459960938
+9,synthetic_mixed,african_savanna_wildlife_tableau.png,Animal31,Zebra,0.93993,952.0980834960938,396.2364501953125,1369.5972900390625,839.8897705078125
+9,synthetic_mixed,african_savanna_wildlife_tableau.png,Animal31,Giraffe,0.93682,740.3820190429688,26.54488182067871,1121.270751953125,620.5950317382812
+10,synthetic_mixed,australian_meadow_wildlife_gathering.png,Elephant-only V2,No detection,,,,,
+10,synthetic_mixed,australian_meadow_wildlife_gathering.png,Animal31,Kangaroo,0.93197,24.164278030395508,511.6354064941406,459.8682556152344,979.8519897460938
+10,synthetic_mixed,australian_meadow_wildlife_gathering.png,Animal31,Koala,0.86215,180.34002685546875,63.2276611328125,430.68487548828125,309.335693359375
+10,synthetic_mixed,australian_meadow_wildlife_gathering.png,Animal31,Camel,0.81324,409.6998596191406,335.962890625,833.4441528320312,765.5211181640625
+10,synthetic_mixed,australian_meadow_wildlife_gathering.png,Animal31,Horse,0.77914,940.0653686523438,320.6317138671875,1407.4412841796875,831.1571044921875
+11,synthetic_mixed,four_wildlife_portraits_in_open_grassland.png,Elephant-only V2,No detection,,,,,
+11,synthetic_mixed,four_wildlife_portraits_in_open_grassland.png,Animal31,Brown-bear,0.9765,103.724853515625,155.9331817626953,530.5046997070312,514.2344970703125
+11,synthetic_mixed,four_wildlife_portraits_in_open_grassland.png,Animal31,Cattle,0.95875,795.5504760742188,69.91144561767578,1338.9354248046875,512.5744018554688
+11,synthetic_mixed,four_wildlife_portraits_in_open_grassland.png,Animal31,Sheep,0.95075,107.19869232177734,561.455322265625,499.26617431640625,949.2083740234375
+11,synthetic_mixed,four_wildlife_portraits_in_open_grassland.png,Animal31,Cheetah,0.93746,793.89404296875,533.8215942382812,1396.394775390625,955.640869140625
+12,synthetic_mixed,lakeside_quartet_in_the_wild.png,Elephant-only V2,No detection,,,,,
+12,synthetic_mixed,lakeside_quartet_in_the_wild.png,Animal31,Red-panda,0.99146,820.8663330078125,631.0364379882812,1409.308837890625,920.544189453125
+12,synthetic_mixed,lakeside_quartet_in_the_wild.png,Animal31,Raccoon,0.96281,57.926918029785156,604.575439453125,490.9055480957031,941.01806640625
+12,synthetic_mixed,lakeside_quartet_in_the_wild.png,Animal31,Lynx,0.94059,988.5278930664062,79.32662963867188,1246.642578125,467.640625
+12,synthetic_mixed,lakeside_quartet_in_the_wild.png,Animal31,Leopard,0.82867,56.51349639892578,157.0163116455078,616.4910888671875,547.4732055664062
+13,synthetic_mixed,meadow_animals_beneath_snowy_peaks.png,Elephant-only V2,No detection,,,,,
+13,synthetic_mixed,meadow_animals_beneath_snowy_peaks.png,Animal31,Cattle,0.97022,66.16852569580078,284.2210998535156,572.1600952148438,786.4259033203125
+13,synthetic_mixed,meadow_animals_beneath_snowy_peaks.png,Animal31,Mule,0.95292,694.0426025390625,187.4296417236328,1103.38134765625,706.89501953125
+13,synthetic_mixed,meadow_animals_beneath_snowy_peaks.png,Animal31,Penguin,0.90355,1032.5947265625,637.1580810546875,1218.8514404296875,939.3131103515625
+13,synthetic_mixed,meadow_animals_beneath_snowy_peaks.png,Animal31,Penguin,0.90305,1249.9710693359375,626.0394287109375,1404.1767578125,926.4140625
+14,synthetic_mixed,meadow_wildlife_quartet.png,Elephant-only V2,No detection,,,,,
+14,synthetic_mixed,meadow_wildlife_quartet.png,Animal31,Rabbit,0.9835,1020.9451293945312,692.8714599609375,1231.47802734375,920.7318725585938
+14,synthetic_mixed,meadow_wildlife_quartet.png,Animal31,Fox,0.97316,73.18254852294922,580.5414428710938,597.0431518554688,963.3798217773438
+14,synthetic_mixed,meadow_wildlife_quartet.png,Animal31,Brown-bear,0.96861,136.1429443359375,152.5867462158203,622.4408569335938,574.8768920898438
+14,synthetic_mixed,meadow_wildlife_quartet.png,Animal31,Deer,0.95739,823.627197265625,70.28417205810547,1341.1385498046875,635.266357421875
+15,synthetic_mixed,panda_leopard_goat_and_macaw_meadow.png,Elephant-only V2,No detection,,,,,
+15,synthetic_mixed,panda_leopard_goat_and_macaw_meadow.png,Animal31,Goat,0.92719,456.93304443359375,187.00782775878906,835.2679443359375,595.6192626953125
+15,synthetic_mixed,panda_leopard_goat_and_macaw_meadow.png,Animal31,Panda,0.91261,29.662429809570312,397.7373352050781,590.8956909179688,983.1618041992188
+15,synthetic_mixed,panda_leopard_goat_and_macaw_meadow.png,Animal31,Parrot,0.87077,1117.3157958984375,54.429325103759766,1267.7742919921875,474.7850341796875
+15,synthetic_mixed,panda_leopard_goat_and_macaw_meadow.png,Animal31,Tiger,0.49929,759.1876831054688,497.09716796875,1430.2469482421875,869.8281860351562
+15,synthetic_mixed,panda_leopard_goat_and_macaw_meadow.png,Animal31,Leopard,0.33901,762.6264038085938,497.16058349609375,1430.725830078125,863.8599243164062
+16,synthetic_mixed,riverbank_wildlife_quartet.png,Elephant-only V2,No detection,,,,,
+16,synthetic_mixed,riverbank_wildlife_quartet.png,Animal31,Monkey,0.96902,209.5106964111328,52.72829055786133,358.8592529296875,263.8211975097656
+16,synthetic_mixed,riverbank_wildlife_quartet.png,Animal31,Tiger,0.93701,125.2293930053711,417.45135498046875,574.0385131835938,751.1832275390625
+16,synthetic_mixed,riverbank_wildlife_quartet.png,Animal31,Rhinoceros,0.92951,790.0640869140625,244.79507446289062,1358.2978515625,611.8362426757812

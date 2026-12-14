@@ -1,0 +1,17 @@
+Image_ID,Category,Source,Output
+1,real_elephant,/home/student/CP10_Animal31/dataset/test/images/ef9e9403c69a9f65_jpg.rf.8e2cdbf7f70ae9fe44d5adc5c5a7147b.jpg,01_real_elephant.png
+2,real_elephant,/home/student/CP10_Animal31/dataset/test/images/23956cdcc77d1125_jpg.rf.ac2593de2f757ac5d2650feda5c64975.jpg,02_real_elephant.png
+3,real_elephant,/home/student/CP10_Animal31/dataset/test/images/024760bfa3f4aec2_jpg.rf.d09fc60902dd7c41b007e4294dafd1f4.jpg,03_real_elephant.png
+4,real_elephant,/home/student/CP10_Animal31/dataset/test/images/44a7948bb458506d_jpg.rf.d84bf35e38556efb90b7d29f9894ec63.jpg,04_real_elephant.png
+5,real_other_animals,/home/student/CP10_Animal31/dataset/test/images/346a180f6fa1ff1c_jpg.rf.d3febda867435f5e1ad3db210c468e48.jpg,05_real_other_animals.png
+6,real_other_animals,/home/student/CP10_Animal31/dataset/test/images/2fd6bc9d2385388f_jpg.rf.a60f153d791bb49769a83abb3d53b708.jpg,06_real_other_animals.png
+7,real_other_animals,/home/student/CP10_Animal31/dataset/test/images/1872b3568de0cf72_jpg.rf.96a58ca53caba210cd1e24b6497d1510.jpg,07_real_other_animals.png
+8,real_other_animals,/home/student/CP10_Animal31/dataset/test/images/0de414a873a3f327_jpg.rf.0465cb0b20b8b2834463d3817e6d6a7e.jpg,08_real_other_animals.png
+9,synthetic_mixed,/mnt/e/CP10_Final_Comparison/synthetic_inputs/african_savanna_wildlife_tableau.png,09_synthetic_mixed.png
+10,synthetic_mixed,/mnt/e/CP10_Final_Comparison/synthetic_inputs/australian_meadow_wildlife_gathering.png,10_synthetic_mixed.png
+11,synthetic_mixed,/mnt/e/CP10_Final_Comparison/synthetic_inputs/four_wildlife_portraits_in_open_grassland.png,11_synthetic_mixed.png
+12,synthetic_mixed,/mnt/e/CP10_Final_Comparison/synthetic_inputs/lakeside_quartet_in_the_wild.png,12_synthetic_mixed.png
+13,synthetic_mixed,/mnt/e/CP10_Final_Comparison/synthetic_inputs/meadow_animals_beneath_snowy_peaks.png,13_synthetic_mixed.png
+14,synthetic_mixed,/mnt/e/CP10_Final_Comparison/synthetic_inputs/meadow_wildlife_quartet.png,14_synthetic_mixed.png
+15,synthetic_mixed,/mnt/e/CP10_Final_Comparison/synthetic_inputs/panda_leopard_goat_and_macaw_meadow.png,15_synthetic_mixed.png
+16,synthetic_mixed,/mnt/e/CP10_Final_Comparison/synthetic_inputs/riverbank_wildlife_quartet.png,16_synthetic_mixed.png
